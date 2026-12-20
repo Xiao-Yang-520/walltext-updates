@@ -1,0 +1,9 @@
+{
+  "version": "1.0.1",
+  "zip": "update-1.0.1.zip.b64",
+  "sha256": "1bac3cd6feaf8f0037a3e0784d72a24a871d80336ebb863244e103f63d929ce6",
+  "size": 17481,
+  "notes": "热更新测试版：优化中文笔画评分并验证免重装升级",
+  "published_at": "2026-12-20T11:21:35Z",
+  "encoding": "base64"
+}
