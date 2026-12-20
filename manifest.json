@@ -1,9 +1,18 @@
 {
-  "version": "1.0.1",
-  "zip": "update-1.0.1.zip.b64",
-  "sha256": "1bac3cd6feaf8f0037a3e0784d72a24a871d80336ebb863244e103f63d929ce6",
-  "size": 17481,
-  "notes": "热更新测试版：优化中文笔画评分并验证免重装升级",
-  "published_at": "2026-12-20T11:21:35Z",
-  "encoding": "base64"
+  "version": "1.2.1",
+  "zip": "update-1.2.1.zip.b64",
+  "sha256": "2fb940905faa70a4e900baa399a4457a92de666037c7f8a2ab15847093db5158",
+  "size": 18318,
+  "notes": "逐格校验可放墙草地，字形更大更粗更清晰；预览去除顶部遮挡；摆放时悬浮窗靠右显示进度、用时并支持暂停和停止",
+  "published_at": "2026-12-20T12:20:51Z",
+  "encoding": "base64",
+  "parts": [
+    "update-1.2.1.zip.b64.0",
+    "update-1.2.1.zip.b64.1",
+    "update-1.2.1.zip.b64.2",
+    "update-1.2.1.zip.b64.3",
+    "update-1.2.1.zip.b64.4",
+    "update-1.2.1.zip.b64.5",
+    "update-1.2.1.zip.b64.6"
+  ]
 }
